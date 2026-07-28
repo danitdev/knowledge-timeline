@@ -47,8 +47,3 @@ git clone https://github.com/danitdev/knowledge-timeline.git
 * Fetch timeline data from a JSON file
 * Support multiple themes
 
-## 👨‍💻 Author
-
-**Danial Hamidzadeh**
-
-GitHub: https://github.com/yourusername
